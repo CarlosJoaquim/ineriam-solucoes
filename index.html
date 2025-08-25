@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ineriam Soluções - Excelência em Serviços Industriais</title>
+    <meta name="description" content="Ineriam Soluções: 8 anos de experiência em serviços industriais em Angola com elevados padrões de qualidade e expertise técnica">
+    <meta name="keywords" content="Ineriam, soluções industriais, Angola, serviços industriais, manutenção industrial">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="js/script.js" as="script">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loadingSpinner">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="Ineriam Soluções" loading="eager">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" class="nav-link active" data-section="home">Início</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about">Sobre</a></li>
+                    <li><a href="#services" class="nav-link" data-section="services">Serviços</a></li>
+                    <li><a href="#partners" class="nav-link" data-section="partners">Parceiros</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contactos</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu" id="mobileMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="content" class="main-content">
+        <!-- Content will be loaded dynamically -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="Ineriam Soluções" height="30" loading="lazy">
+                    <p>Soluções industriais com excelência e qualidade</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Empresa</h4>
+                        <ul>
+                            <li><a href="#about" data-section="about">Sobre Nós</a></li>
+                            <li><a href="#services" data-section="services">Serviços</a></li>
+                            <li><a href="#partners" data-section="partners">Parceiros</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Suporte</h4>
+                        <ul>
+                            <li><a href="#contact" data-section="contact">Contactos</a></li>
+                            <li><a href="#" id="faq-link">FAQ</a></li>
+                            <li><a href="#" id="privacy-link">Política de Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contactos</h4>
+                        <ul>
+                            <li><i class="fas fa-envelope"></i> Geral@ineriam.net</li>
+                            <li><i class="fas fa-phone"></i> +244 974858611</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Via Expressa Avenida Fidel de Castro / Zango2</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Ineriam Soluções. Todos os direitos reservados.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Image Modal -->
+    <div class="modal" id="imageModal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="">
+            <a class="prev" aria-label="Imagem anterior">&#10094;</a>
+            <a class="next" aria-label="Próxima imagem">&#10095;</a>
+        </div>
+        <div class="image-counter" id="imageCounter"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Ineriam Soluções",
+        "url": "https://www.ineriam.com",
+        "logo": "https://www.ineriam.com/assets/logo.png",
+        "description": "Empresa angolana com 8 anos de experiência em prestação de serviços no sector industrial",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Via Expressa Avenida Fidel de Castro",
+            "addressLocality": "Zango2",
+            "addressCountry": "AO"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+244-974858611",
+            "contactType": "Customer service",
+            "email": "geral@ineriam.net"
+        }
+    }
+    </script>
+</body>
+</html>
